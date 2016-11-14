@@ -44,7 +44,7 @@ This tekst is hidden by default but could contain some information about:
  	<li>Usages of cookies.</li>
  	<li>How to block cookies.</li>
  	<li>How to delete cookies.</li>
- 	<li>Information for questions and complaints.</li>
+ 	<li>Information about questions and complaints.</li>
 </ul>
 
 When you are done with this bigger section, it would be quite long. You don't want a user to scroll up again to accept, so you can safely use the <code>[accept_button]</code> shortcode multiple times on the page and even within the <code>[readmore]..[/readmore]</code> tags.
