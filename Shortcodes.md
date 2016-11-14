@@ -15,7 +15,7 @@ Site name uses cookies for:
 <ul>
  	<li>Optimizing</li>
  	<li>Getting user statistics</li>
- 	<li>The user, administration and targeting of adverts</li>
+ 	<li>The use, administration and targeting of adverts</li>
  	<li>Intergration with social media.</li>
 </ul>
 
