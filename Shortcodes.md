@@ -4,7 +4,7 @@ There are currently 2 shortcodes available.
 `[accept_button]` creates a big green accept button. 
 
 ## Read more
-`[readmore]...[/readmore]` create a 'hidden' readmore section. If you want to provide optional/additional content in to the page. 
+`[readmore]...[/readmore]` create a 'hidden' read more section. If you want to provide optional/additional content into the page. 
 
 ## Example
 
@@ -25,7 +25,7 @@ We need to record your......
 
 [readmore]
 
-This tekst is hidden by default but could contain some information about:
+This text is hidden by default but could contain some information about:
 <ul>
  	<li>What cookies are </li>
  	<li>How they work</li>
